@@ -1,0 +1,15 @@
+P0;Laptop0;58033
+P1;Speaker1;28598
+P2;Mouse2;9367
+P3;Keyboard3;61367
+P4;Phone4;34974
+P5;Laptop5;33509
+P6;Monitor6;60474
+P7;Speaker7;52402
+P8;Laptop8;78773
+P9;Monitor9;19818
+P10;Keyboard10;43382
+P11;Laptop11;76227
+P12;Speaker12;4797
+P13;Laptop13;19462
+P14;Headphones14;85249

@@ -1,0 +1,10 @@
+TI;10000000;Camila;rincon
+CE;10000001;Ana;garcia
+CC;10000002;Camila;valenzuela
+CE;10000003;Camila;rincon
+TI;10000004;Luis;garcia
+CE;10000005;Camila;valenzuela
+CE;10000006;Luis;valenzuela
+CC;10000007;Ana;barajas
+TI;10000008;Ana;barajas
+CE;10000009;Luis;valenzuela
